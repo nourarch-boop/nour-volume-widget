@@ -1,0 +1,8 @@
+# Compiled audio spectrum daemon (rebuilt cleanly per-distro by install.sh)
+contents/bin/soundbars-audio
+*.o
+
+# Editor & OS files
+.DS_Store
+*~
+*.swp

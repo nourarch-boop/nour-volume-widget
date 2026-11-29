@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="themeKey" type="String">
+      <default>copper</default>
+    </entry>
+    <entry name="customColor" type="String">
+      <default>#ff7a59</default>
+    </entry>
+    <entry name="cardOpacity" type="Double">
+      <default>0.0</default>
+    </entry>
+    <entry name="showHaloGlow" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="dialStyle" type="String">
+      <default>watchInside</default>
+    </entry>
+    <entry name="showHeader" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showHint" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="compactKnobOnly" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="wheelStep" type="Int">
+      <default>2</default>
+    </entry>
+    <entry name="syncPhysicalSpeaker" type="Bool">
+      <default>true</default>
+    </entry>
+
+    <!-- Merged Sound Bars Visualizer settings -->
+    <entry name="showSoundBars" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="barsPlacement" type="String">
+      <default>bottom</default>
+    </entry>
+    <entry name="barsHeight" type="Int">
+      <default>58</default>
+    </entry>
+    <entry name="barsCount" type="Int">
+      <default>40</default>
+    </entry>
+    <entry name="barsSpacingRatio" type="Int">
+      <default>30</default>
+    </entry>
+    <entry name="barsRadius" type="Int">
+      <default>3</default>
+    </entry>
+    <entry name="barsMinHeight" type="Int">
+      <default>6</default>
+    </entry>
+    <entry name="barsColorMode" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="barsCustomColor" type="String">
+      <default>#ffffff</default>
+    </entry>
+    <entry name="barsFillOpacity" type="Int">
+      <default>16</default>
+    </entry>
+    <entry name="barsBorderOpacity" type="Int">
+      <default>42</default>
+    </entry>
+    <entry name="barsBorderWidth" type="Int">
+      <default>1</default>
+    </entry>
+    <entry name="barsUseGradient" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="barsShowPeakCaps" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="barsCapHeight" type="Int">
+      <default>4</default>
+    </entry>
+    <entry name="barsCapGap" type="Int">
+      <default>4</default>
+    </entry>
+    <entry name="barsCapFallSpeed" type="Int">
+      <default>50</default>
+    </entry>
+    <entry name="barsSensitivity" type="Int">
+      <default>100</default>
+    </entry>
+    <entry name="barsSmoothing" type="Int">
+      <default>42</default>
+    </entry>
+    <entry name="barsIdleWaveEnabled" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="barsIdleWaveHeight" type="Int">
+      <default>26</default>
+    </entry>
+    <entry name="barsIdleWaveSpeed" type="Int">
+      <default>45</default>
+    </entry>
+    <entry name="barsWsPort" type="Int">
+      <default>47891</default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Nour"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Backlit rotary volume knob and transparent sound bars visualizer desktop widget styled after Nour Multimedia",
+        "EnabledByDefault": true,
+        "Icon": "audio-volume-high",
+        "Id": "com.nour.volume",
+        "License": "GPL-3.0-or-later",
+        "Name": "Nour Volume",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
