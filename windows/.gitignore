@@ -1,0 +1,5 @@
+bin/
+*.exe
+*.ico
+preview.png
+test-results.txt
